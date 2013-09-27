@@ -1,1 +1,0 @@
-Welcome to the Magento-Catalog-Import wiki!
