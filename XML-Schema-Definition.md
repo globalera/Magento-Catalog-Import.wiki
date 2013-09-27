@@ -1,0 +1,1 @@
+The <a href="http://www.globalera.com/catalog-xml-reference.xls">XML Schema Definition</a> file helps you&nbsp; in understanding the tag elements ..
