@@ -8,7 +8,7 @@
 * Supported Operating Systems:
  * Linux x86, x86-64
 * PHP Compatibility:
- * 5.2.13 - 5.5.30
+ * 5.4.0 - 5.5.30
 * Required PHP extensions:
  * PDO_MySQL
  * simplexml
