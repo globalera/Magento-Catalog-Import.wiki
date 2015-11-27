@@ -4,7 +4,7 @@
 * Read the instructions [herein](https://github.com/globalera/Magento-Catalog-Import#magento-catalog-import) for further setup and usage details.
 
 ### Requirements
-* Magento version 1.9.0.1 or higher
+* Magento version 1.7.0.0 or higher
 * Supported Operating Systems:
  * Linux x86, x86-64
 * PHP Compatibility:
