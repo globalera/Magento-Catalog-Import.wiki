@@ -1,1 +1,1 @@
-The <a href="http://www.globalera.com/catalog-xml-reference.xls">XML Schema Definition</a> file helps you&nbsp; in understanding the tag elements ..
+The <a href="https://github.com/globalera/Magento-Catalog-Import/blob/master/catalog-import-xml-specification.ods">XML Schema Definition</a> file helps you&nbsp; in understanding the tag elements ..
